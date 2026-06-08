@@ -6,12 +6,10 @@ def main():
     print("Welcome to Grade Statistics Program")
     input_filename = "grades.txt"
     output_filename = "results.txt"
-
     grades = read_grades_from_file(input_filename)
     if not grades:
-        print("No valid grades to process.")
+        print("No data to process.")
         return
-
     highest, lowest, average = calculate_statistics(grades)
     print(f"\nHighest: {highest:.2f}")
     print(f"Lowest: {lowest:.2f}")
